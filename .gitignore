@@ -8,3 +8,4 @@ env/
 .vscode/
 .idea/
 *.mp3
+__init__.py
