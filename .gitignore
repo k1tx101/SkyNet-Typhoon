@@ -7,5 +7,5 @@ env/
 .DS_Store
 .vscode/
 .idea/
-*.mp3
+*.mp3/
 __init__.py
